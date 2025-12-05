@@ -7,7 +7,9 @@
     <title>Mi App</title>
 </head>
 <body>
-    <a href=""></a>
+    <a href="{{route("home")}}">Autores</a>
+    <a href="{{route("home")}}">Libros</a>
+
     @yield('content')
 
     <script src="vendor/livewire/livewire.js"
