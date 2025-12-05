@@ -17,7 +17,8 @@ class AutorFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'nombre' => fake()->name(),
+            'nacionalidad' => fake()->word(),
         ];
     }
 }
